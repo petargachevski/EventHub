@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <title>EventHub - Администрација на база (/db)</title>
+</head>
+<body>
+
+  <h1>Администрација на база на податоци</h1>
+
+  <p>Оваа страница е наменета за бришење и иницијално полнење на базата со податоци.</p>
+
+  <h2>1. Избриши ги сите настани</h2>
+  <form action="/api/db/reset" method="post">
+    <button type="submit" style="background-color: red; color: white; padding: 8px 16px;">
+      Избриши ги сите податоци
+    </button>
+  </form>
+
+  <h2>2. Внеси иницијални податоци (пример настани)</h2>
+  <form action="/api/db/seed" method="post" style="margin-top: 10px;">
+    <button type="submit" style="background-color: green; color: white; padding: 8px 16px;">
+      Внеси пример настани
+    </button>
+  </form>
+
+  <p style="margin-top: 20px;">
+    <a href="/index.html">⟵ Назад кон почетната страница</a>
+  </p>
+
+</body>
+</html>

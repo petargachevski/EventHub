@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <title>EventHub - Регистрација</title>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Почетна</a> |
+    <a href="login.html">Најава</a> |
+    <a href="register.html">Регистрација</a> |
+    <a href="event-add.html">Додај настан</a> |
+    <a href="search.html">Пребарување</a>
+  </nav>
+  <hr>
+
+  <h1>Регистрација</h1>
+
+  <form>
+    <div>
+      <label for="name">Име и презиме:</label><br>
+      <input type="text" id="name" name="name" placeholder="Име и презиме" style="width: 250px;">
+    </div>
+
+    <div style="margin-top: 10px;">
+      <label for="email">E-mail:</label><br>
+      <input type="email" id="email" name="email" placeholder="user@example.com" style="width: 250px;">
+    </div>
+
+    <div style="margin-top: 10px;">
+      <label for="password">Лозинка:</label><br>
+      <input type="password" id="password" name="password" placeholder="Внеси лозинка" style="width: 250px;">
+    </div>
+
+    <div style="margin-top: 10px;">
+      <label for="role">Тип на корисник:</label><br>
+      <select id="role" name="role">
+        <option value="user">Регистриран корисник</option>
+        <option value="admin">Администратор</option>
+      </select>
+    </div>
+
+    <div style="margin-top: 10px;">
+      <button type="submit">Регистрирај се</button>
+    </div>
+
+    <p style="margin-top: 10px;">
+      Веќе имаш профил? <a href="login.html">Најави се</a>
+    </p>
+  </form>
+
+</body>
+</html>

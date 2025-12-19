@@ -1,0 +1,16 @@
+{
+  "name": "eventhub",
+  "version": "1.0.0",
+  "description": "EventHub - веб апликација за организирање и пријавување на настани.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.0",
+    "mongoose": "^9.0.0"
+  }
+}
